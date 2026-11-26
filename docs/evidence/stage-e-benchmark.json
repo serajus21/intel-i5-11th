@@ -1,0 +1,120 @@
+{
+  "measuredAt": "2026-11-15T18:26:56.466Z",
+  "method": "Single Node.js process; wall-clock CPU microbenchmarks with warmup. Construction includes disposal. Labels include camera fit/projection/occlusion/layout, but exclude DOM updates. Package silkscreen texture is excluded.",
+  "limits": "Not browser FPS, WebGL/GPU time, browser load time, memory, battery use, or an ASUS laptop measurement. Host scheduling and garbage collection affect timings. No pass/fail threshold is inferred from these timings.",
+  "environment": {
+    "node": "v24.18.0",
+    "platform": "linux",
+    "architecture": "x64",
+    "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+    "three": "0.187.0"
+  },
+  "bundle": {
+    "bytes": 637812,
+    "sha256": "1d47b464402623bd9f0f7a17dedaa4a4c655c784f872ca10c0b98870795f30e5"
+  },
+  "geometry": {
+    "package": {
+      "triangles": 156831,
+      "meshes": 22
+    },
+    "die": {
+      "triangles": 4272,
+      "meshes": 25
+    },
+    "core": {
+      "triangles": 4704,
+      "meshes": 28
+    }
+  },
+  "constructionAndDisposal": {
+    "package": {
+      "samples": 25,
+      "warmup": 5,
+      "medianMs": 5.2654,
+      "p95Ms": 10.9494,
+      "maxMs": 12.1001
+    },
+    "die": {
+      "samples": 25,
+      "warmup": 5,
+      "medianMs": 0.9927,
+      "p95Ms": 1.4348,
+      "maxMs": 1.7196
+    },
+    "core": {
+      "samples": 25,
+      "warmup": 5,
+      "medianMs": 1.1128,
+      "p95Ms": 1.7998,
+      "maxMs": 1.8027
+    }
+  },
+  "labelMath": {
+    "package-900x550": {
+      "samples": 720,
+      "warmup": 72,
+      "medianMs": 0.0126,
+      "p95Ms": 0.0476,
+      "maxMs": 1.0031
+    },
+    "package-390x280": {
+      "samples": 720,
+      "warmup": 72,
+      "medianMs": 0.0184,
+      "p95Ms": 0.0651,
+      "maxMs": 1.0434
+    },
+    "die-900x550": {
+      "samples": 720,
+      "warmup": 72,
+      "medianMs": 0.0141,
+      "p95Ms": 0.0207,
+      "maxMs": 0.2201
+    },
+    "die-390x280": {
+      "samples": 720,
+      "warmup": 72,
+      "medianMs": 0.0224,
+      "p95Ms": 0.0936,
+      "maxMs": 0.8798
+    },
+    "core-900x550": {
+      "samples": 720,
+      "warmup": 72,
+      "medianMs": 0.0132,
+      "p95Ms": 0.0422,
+      "maxMs": 1.498
+    },
+    "core-390x280": {
+      "samples": 720,
+      "warmup": 72,
+      "medianMs": 0.02,
+      "p95Ms": 0.1034,
+      "maxMs": 0.8274
+    }
+  },
+  "assemblyAndBounds": {
+    "samples": 1000,
+    "warmup": 202,
+    "medianMs": 0.0133,
+    "p95Ms": 0.0408,
+    "maxMs": 1.4379
+  },
+  "drawingBuffers": {
+    "balanced": {
+      "width": 3840,
+      "height": 2160,
+      "ratio": 0.549006538223677,
+      "pixelWidth": 2108,
+      "pixelHeight": 1185
+    },
+    "efficient": {
+      "width": 3840,
+      "height": 2160,
+      "ratio": 0.3882062460937135,
+      "pixelWidth": 1490,
+      "pixelHeight": 838
+    }
+  }
+}

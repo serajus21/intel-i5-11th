@@ -1,0 +1,12 @@
+'use strict';
+globalThis.CBuildEvidence={
+  "compiler": "cc (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3)",
+  "options": "-std=c11 -O1 -fno-inline -S -masm=intel",
+  "source": "#include <stdint.h>\n#define INITIAL_A 255\n#define INITIAL_B 1\n\nuint8_t add8(uint8_t a, uint8_t b) {\n    return (uint8_t)(a + b);\n}\n\nint main(void) {\n    volatile uint8_t a = INITIAL_A;\n    volatile uint8_t b = INITIAL_B;\n    return add8(a, b);\n}\n",
+  "preprocessed": "/* System-header declarations omitted from this excerpt. */\nuint8_t add8(uint8_t a, uint8_t b) {\n    return (uint8_t)(a + b);\n}\nint main(void) {\n    volatile uint8_t a = 255;\n    volatile uint8_t b = 1;\n    return add8(a, b);\n}\n",
+  "assembly": "\t.file\t\"add8.c\"\n\t.intel_syntax noprefix\n\t.text\n\t.globl\t\"add8\"\n\t.type\t\"add8\", @function\n\"add8\":\n.LFB0:\n\t.cfi_startproc\n\tlea\teax, [rdi+rsi]\n\tret\n\t.cfi_endproc\n.LFE0:\n\t.size\t\"add8\", .-\"add8\"\n\t.globl\t\"main\"\n\t.type\t\"main\", @function\n\"main\":\n.LFB1:\n\t.cfi_startproc\n\tsub\trsp, 16\n\t.cfi_def_cfa_offset 24\n\tmov\tBYTE PTR [rsp+15], -1\n\tmov\tBYTE PTR [rsp+14], 1\n\tmovzx\tesi, BYTE PTR [rsp+14]\n\tmovzx\tesi, sil\n\tmovzx\tedi, BYTE PTR [rsp+15]\n\tcall\t\"add8\"\n\tmovzx\teax, al\n\tadd\trsp, 16\n\t.cfi_def_cfa_offset 8\n\tret\n\t.cfi_endproc\n.LFE1:\n\t.size\t\"main\", .-\"main\"\n\t.ident\t\"GCC: (GNU) 16.2.1 20261029 (Red Hat 16.2.1-3)\"\n\t.section\t.note.GNU-stack,\"\",@progbits\n",
+  "object": "\nadd8.o:     file format elf64-x86-64\n\n\nDisassembly of section .text:\n\n0000000000000000 <add8>:\n   0:\t8d 04 37             \tlea    eax,[rdi+rsi*1]\n   3:\tc3                   \tret\n\n0000000000000004 <main>:\n   4:\t48 83 ec 10          \tsub    rsp,0x10\n   8:\tc6 44 24 0f ff       \tmov    BYTE PTR [rsp+0xf],0xff\n   d:\tc6 44 24 0e 01       \tmov    BYTE PTR [rsp+0xe],0x1\n  12:\t0f b6 74 24 0e       \tmovzx  esi,BYTE PTR [rsp+0xe]\n  17:\t40 0f b6 f6          \tmovzx  esi,sil\n  1b:\t0f b6 7c 24 0f       \tmovzx  edi,BYTE PTR [rsp+0xf]\n  20:\te8 00 00 00 00       \tcall   25 <main+0x21>\n  25:\t0f b6 c0             \tmovzx  eax,al\n  28:\t48 83 c4 10          \tadd    rsp,0x10\n  2c:\tc3                   \tret\n",
+  "linked": "add8: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=6848315239caf9fd92852a44683eb3badb06b5e1, for GNU/Linux 3.2.0, not stripped\n",
+  "objectBytes": 1440,
+  "executableBytes": 12408
+};

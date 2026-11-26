@@ -1,0 +1,28 @@
+
+> inside-the-i5@1.0.0 test
+> node tests/run.cjs
+
+PASS: 432 fitted camera orientations/aspects, 96 far-side die picks, underside contacts, collision clearance and bounded geometry (156831 triangles / 22 meshes).
+PASS: 202 reversible assembly states, fixed layer order, attachment relationships, independently checked bounds, stable GPU resources, invalid-state rejection and 54 exploded preset/aspect fits.
+PASS: 189 component fits, 216 label layouts, surface occlusion, visibility/isolation restoration, solid collision clearance and pausable focus transitions.
+PASS: lazy initialization, guide selection, camera presets, zoom limits, mouse/touch/keyboard navigation, picking, resize, idle/hidden scheduling, reduced motion, context recovery and disposal.
+PASS: assembly slider and endpoints, automatic framing without orbit drift, moving selection, exploded picking/presets, camera-only reset, validation and separation retention across tabs/context recovery.
+PASS: component focus/following, per-part visibility, isolation/restoration, last-visible safeguard, hidden hit filtering, label selection/toggle, interrupted/paused flights, reduced motion, resize and context-state retention.
+PASS: graceful no-WebGL fallback, offline bundle bootstrap, local asset references and coalesced/cancelled frame requests.
+PASS: internal content/cache evidence, 204 block fits, 408 orbit picks, 144 label layouts, backdrop occlusion, relationship visibility and disposal. Budgets: [{"kind":"die","triangles":4272,"meshes":25},{"kind":"core","triangles":4704,"meshes":28}].
+PASS: package/die/core navigation, exact state return, per-core visibility/isolation, focus, lazy bounded model reuse, listener/resource disposal, resize, hidden scheduling, context recovery and navigable no-WebGL guide.
+PASS: 72 pixel-budget configurations, allocation reuse/deferred resize, quality retention, context recovery, motion preferences, stable toggle names, concise selection announcements and options/label keyboard focus.
+PASS: 600 mixed actions keep finite cameras, visible components, bounded resources, idle suspension and all options usable in the no-WebGL guide.
+PASS: exhaustive 65,536 pairs, intermediate states, carry, immutability, reverse replay, bounds, reset and invalid operands.
+PASS: UI stepping, disabled endpoints, backward clearing, presets, zero result, carry display, edit invalidation, recovery and reset.
+PASS: eight-bit display padding, two-digit hex, 255 + 255 and rejection of 256.
+PASS: shared operand updates and invalidation reach Unit 3; Unit 2 steps leave trace unchanged.
+PASS: 65,536 bit traces, every intermediate sum/carry, backward replay, bounds and agreement with Unit 2.
+PASS: playback, pause, speed rescheduling, backward unknowns, reset, completion, hidden-tab pause and input invalidation.
+PASS: workspace pause preserves trace progress and cancels playback.
+PASS: all NAND states, rail exclusivity, transistor states, invalid inputs, switch geometry, truth-row application, device inspection, toggles and reset.
+PASS: 65,536 ADD results and six flags, four instruction states, MOV flag preservation, reverse replay, bounds and validation.
+PASS: instruction UI steps, presets, overflow, reset, back, invalid inputs and recovery.
+PASS: Unit 6 seven stages, artifact presence, forward/back replay, selection, reset and bounds.
+PASS: Unit 7 boundaries, 1,024 byte writes, 4,096 DataView comparisons, invalid writes, inspection, UI undo and reset.
+PASS: all seven panel transformations, single visible panel, tab semantics/keyboard, shared inputs, node/state preservation, pause/resize hooks and initial fragments.
